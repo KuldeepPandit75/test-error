@@ -7,18 +7,39 @@ on:
 
 jobs:
   deploy:
-    # [ERR-ENV-05] Invalid GitHub-hosted runner image label
-    runs-on: ubuntu-99.04
+    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
 
-      # [ERR-ENV-06] Runs build before dependencies are installed and uses unguarded secret
-      - name: Build application before install
-        run: npm run build
-        env:
-          DEPLOY_TOKEN: ${{ secrets.MISSING_DEPLOY_TOKEN }}
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
 
       - name: Install dependencies
-        run: npm ci
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install
+          fi
+
+      - name: Check deploy token
+        id: deploy_token
+        env:
+          DEPLOY_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
+        run: |
+          if [ -z "$DEPLOY_TOKEN" ]; then
+            echo "DEPLOY_TOKEN secret is not configured; deploy steps will be skipped."
+            echo "present=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build application
+        if: steps.deploy_token.outputs.present == 'true'
+        run: npm run build
+        env:
+          DEPLOY_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
