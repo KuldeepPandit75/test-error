@@ -1,5 +1,1 @@
-// [ERR-SYN-03] Syntax Error: Unclosed curly brace in function body
-export function checkStatus(active) {
-  if (active) {
-    return "ACTIVE";
-  return "INACTIVE";
+// [ERR-SYN-03] Syntax Error: Unclosed curly brace in function body\nexport function checkStatus(active) {\n  if (active) {\n    return "ACTIVE";\n  }\n  return "INACTIVE";\n}
