@@ -1,9 +1,10 @@
 'use client';
 import dynamic from "next/dynamic";
+import React from "react";
 
-const ClientOnlyWidget = dynamic(
-  () => import("../../src/build/bld06-missing-css")
-);
+const Widget = () => <div>Widget</div>;
+
+const ClientOnlyWidget = dynamic(() => Promise.resolve({ default: Widget }));
 
 export default function BrokenSsrDynamicPage() {
   return <ClientOnlyWidget />;

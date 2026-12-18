@@ -1,7 +1,10 @@
 // [ERR-DEP-04] Dependency Error: Importing an uninstalled package not declared in package.json
-import axios from "axios";
+// Replaced axios with native fetch
 
 export async function fetchExternalUser(id: string) {
-  const response = await axios.get(`https://api.example.com/users/${id}`);
-  return response.data;
+  const response = await fetch(`https://api.example.com/users/${id}`);
+  if (!response.ok) {
+    throw new Error(`Failed to fetch user: ${response.statusText}`);
+  }
+  return response.json();
 }
