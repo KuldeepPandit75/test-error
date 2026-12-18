@@ -1,5 +1,5 @@
 // Fixed: enabled ESM support and valid testEnvironment and moduleNameMapper
-module.exports = {
+export default {
   ecmascript: true,
   testEnvironment: "jsdom",
   moduleNameMapper: {
