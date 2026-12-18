@@ -1,13 +1,24 @@
-// Buggy array implementations for unit test failure cases ERR-UNIT-10 through ERR-UNIT-12
+/**
+ * Array utility functions.
+ */
 
-export function findMax(numbers) {
-  return Math.min(...numbers); // [ERR-UNIT-10] Bug: uses Math.min instead of Math.max
+/**
+ * Returns the largest value in the array.
+ */
+export function findMax(arr) {
+  return arr.reduce((max, value) => (value > max ? value : max), -Infinity);
 }
 
-export function unique(items) {
-  return [...items]; // [ERR-UNIT-11] Bug: does not deduplicate items
+/**
+ * Removes duplicate values while preserving the original order.
+ */
+export function unique(arr) {
+  return Array.from(new Set(arr));
 }
 
-export function sumArray(numbers) {
-  return numbers.reduce((acc, n) => acc + n, 1); // [ERR-UNIT-12] Bug: initial accumulator is 1 instead of 0
+/**
+ * Returns the sum of all numeric values in the array.
+ */
+export function sumArray(arr) {
+  return arr.reduce((total, value) => total + value, 0);
 }

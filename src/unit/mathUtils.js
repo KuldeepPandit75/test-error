@@ -1,19 +1,37 @@
-// Buggy math implementations for unit test failure cases ERR-UNIT-02 through ERR-UNIT-05
+/**
+ * Math utility functions.
+ */
 
+/**
+ * Subtracts the second number from the first.
+ */
 export function subtract(a, b) {
-  return a + b; // [ERR-UNIT-02] Bug: adds instead of subtracts
+  return a - b;
 }
 
+/**
+ * Divides the first number by the second.
+ */
 export function divide(a, b) {
-  return b / a; // [ERR-UNIT-03] Bug: operands reversed
+  return a / b;
 }
 
-export function isEven(n) {
-  return n % 2 === 1; // [ERR-UNIT-04] Bug: checks odd instead of even
+/**
+ * Returns true when the given number is even.
+ */
+export function isEven(value) {
+  return value % 2 === 0;
 }
 
+/**
+ * Restricts a value to the inclusive range [min, max].
+ */
 export function clamp(value, min, max) {
-  if (value < min) return min;
-  // [ERR-UNIT-05] Bug: ignores upper bound max
+  if (value < min) {
+    return min;
+  }
+  if (value > max) {
+    return max;
+  }
   return value;
 }
