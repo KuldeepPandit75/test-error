@@ -2,7 +2,7 @@
 export function BrokenLintImage() {
   return (
     <div>
-      <img src="/next.svg" />
+      <img src="/next.svg" alt="" />
     </div>
   );
 }
