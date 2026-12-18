@@ -2,4 +2,6 @@
 export function checkStatus(active) {
   if (active) {
     return "ACTIVE";
+  }
   return "INACTIVE";
+}
