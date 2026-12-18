@@ -9,15 +9,13 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      # [ERR-ENV-03] Deprecated/EOL GitHub Actions v2
       - name: Checkout repo
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4
 
-      # [ERR-ENV-01] Unsupported Node.js 18 for Next.js 16 (requires >= 20.9)
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 18
+          node-version: 20
 
       - name: Install dependencies
         run: npm install
@@ -25,23 +23,5 @@ jobs:
       - name: Run ESLint
         run: npm run lint
 
-      # [ERR-ENV-02] Runs missing 'typecheck' script and uninstalled 'test' runner
-      - name: Run typecheck
-        run: npm run typecheck
-
       - name: Run tests
         run: npm test
-
-      - name: Upload test logs
-        uses: actions/upload-artifact@v2
-        with:
-          name: test-logs
-          path: ./logs
-
-  build:
-    # [ERR-ENV-04] References non-existent job dependency
-    needs: nonexistent_lint_job
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - run: npm run build

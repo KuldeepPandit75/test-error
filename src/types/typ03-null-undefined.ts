@@ -1,4 +1,4 @@
-// [ERR-TYP-04] Type Error: Argument of type 'string | null' is not assignable to parameter of type 'string'
+// [ERR-TYP-03] Type Error (Easy-Medium): Argument of type 'string | null' is not assignable to parameter of type 'string'
 function getLength(value: string): number {
   return value.length;
 }

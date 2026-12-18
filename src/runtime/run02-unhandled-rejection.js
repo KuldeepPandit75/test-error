@@ -1,4 +1,4 @@
-// [ERR-RUN-07] Runtime Error: Unhandled Promise rejection during async execution
+// [ERR-RUN-02] Runtime Error (Medium-Hard): Unhandled Promise rejection during async execution
 export function triggerUnhandledRejection() {
   return Promise.reject(new Error("Runtime failure: upstream connection dropped"));
 }

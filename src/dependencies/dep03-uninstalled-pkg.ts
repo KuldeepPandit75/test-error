@@ -1,4 +1,4 @@
-// [ERR-DEP-04] Dependency Error: Importing an uninstalled package not declared in package.json
+// [ERR-DEP-03] Dependency Error (Medium): Importing an uninstalled package not declared in package.json
 import axios from "axios";
 
 export async function fetchExternalUser(id: string) {

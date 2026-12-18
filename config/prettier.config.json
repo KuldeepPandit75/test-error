@@ -1,6 +1,0 @@
-{
-  "_comment": "[ERR-CFG-06] Configuration Error: Invalid Prettier option types and enum values",
-  "tabWidth": "four",
-  "trailingComma": "always-invalid",
-  "semi": "yes"
-}

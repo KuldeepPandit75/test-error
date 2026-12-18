@@ -1,6 +1,0 @@
-/* [ERR-BLD-10] Build/CSS Compilation Error: Unresolvable CSS @import and invalid Tailwind @apply utility */
-@import "./does-not-exist.css";
-
-.broken-tailwind-box {
-  @apply nonexistent-tailwind-utility-xyz;
-}

@@ -1,7 +1,0 @@
-{
-  "_comment": "[ERR-CFG-10] Configuration Error: Out-of-range TCP port, invalid logLevel, negative timeout",
-  "appName": "test-error",
-  "port": 70000,
-  "logLevel": "verbose_unknown",
-  "apiTimeoutMs": -1
-}
