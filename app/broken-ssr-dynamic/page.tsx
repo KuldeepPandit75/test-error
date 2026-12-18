@@ -1,4 +1,5 @@
 // [ERR-BLD-07] Build Error: `ssr: false` is not allowed with `next/dynamic` inside Server Components
+'use client';
 import dynamic from "next/dynamic";
 
 const ClientOnlyWidget = dynamic(

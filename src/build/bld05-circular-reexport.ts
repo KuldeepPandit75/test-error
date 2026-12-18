@@ -1,3 +1,4 @@
 // [ERR-BLD-05] Build Error: Conflicting star re-exports for 'sharedValue'
-export * from "./bld05-part-a";
-export * from "./bld05-part-b";
+// Fixed by explicitly re-exporting with aliases to resolve ambiguity
+export { sharedValue as sharedValueA } from "./bld05-part-a";
+export { sharedValue as sharedValueB } from "./bld05-part-b";
