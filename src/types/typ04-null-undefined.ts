@@ -4,5 +4,5 @@ function getLength(value: string): number {
 }
 
 export function measureNullable(input: string | null): number {
-  return getLength(input);
+  return input ? input.length : 0;
 }

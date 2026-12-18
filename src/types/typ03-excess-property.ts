@@ -7,5 +7,4 @@ interface RoleConfig {
 export const roleEntry: RoleConfig = {
   id: 42,
   role: "admin",
-  unknownRole: true,
 };

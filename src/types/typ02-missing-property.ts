@@ -8,4 +8,5 @@ export interface UserProfile {
 export const defaultUser: UserProfile = {
   id: 1,
   name: "Alice",
+  email: "alice@example.com",
 };
