@@ -1,4 +1,4 @@
-export interface BuildConfigMeta {
-  target: string;
-  minify: boolean;
-}
+export type BuildConfigMeta = {
+  version: string;
+  env: string;
+};

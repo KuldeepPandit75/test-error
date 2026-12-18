@@ -1,1 +1,5 @@
-export const sharedValue = "from-part-a";
+export const sharedValue = "part-a";
+
+export function partAFn() {
+  return sharedValue;
+}
