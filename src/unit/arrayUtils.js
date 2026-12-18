@@ -1,4 +1,17 @@
-// [ERR-UNIT-03] Logic Error: initial accumulator is 1 instead of 0
-export function sumArray(numbers) {
-  return numbers.reduce((acc, n) => acc + n, 1);
+export function sumArray(arr) {
+  return arr.reduce((sum, value) => sum + value, 0);
 }
+
+export function sum(arr) {
+  return sumArray(arr);
+}
+
+export function sumAll(arr) {
+  return sumArray(arr);
+}
+
+export function calculateSum(arr) {
+  return sumArray(arr);
+}
+
+export default sumArray;
