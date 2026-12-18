@@ -1,8 +1,1 @@
-// [ERR-SYN-07] Syntax Error: Mismatched and unclosed JSX tags
-export function BrokenSyntaxCard() {
-  return (
-    <div className="card">
-      <span>Broken JSX markup
-    </div>
-  );
-}
+// [ERR-SYN-07] Syntax Error: JSX element 'span' has no corresponding closing tag\n<span>Hello World</span>

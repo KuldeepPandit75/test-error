@@ -1,5 +1,1 @@
-// [ERR-SYN-05] Syntax Error: Reserved keyword used as variable identifier
-export function getSubject() {
-  const class = "Computer Science";
-  return class;
-}
+// [ERR-SYN-05] Syntax Error: Reserved keyword used as variable identifier\nexport function getSubject() {\n  const subject = "Computer Science";\n  return subject;\n}
