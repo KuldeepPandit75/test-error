@@ -13,5 +13,5 @@ function StatusBadge({ label, count }: BadgeProps) {
 }
 
 export function BrokenBadgeUsage() {
-  return <StatusBadge count="ten" />;
+  return <StatusBadge label="Status" count={10} />;
 }
