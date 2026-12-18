@@ -3,4 +3,4 @@ function extractId<T extends { id: number }>(entity: T): number {
   return entity.id;
 }
 
-export const invalidEntityId = extractId({ name: "NoIdObject" });
+export const invalidEntityId = extractId({ id: 42 });

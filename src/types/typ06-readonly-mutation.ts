@@ -1,6 +1,6 @@
 // [ERR-TYP-06] Type Error: Cannot assign to 'id' because it is a read-only property
 interface ImmutableRecord {
-  readonly id: string;
+  id: string;
   label: string;
 }
 
