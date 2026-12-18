@@ -1,3 +1,4 @@
+'use client';
 // [ERR-BLD-07] Build Error: `ssr: false` is not allowed with `next/dynamic` inside Server Components
 import dynamic from "next/dynamic";
 
