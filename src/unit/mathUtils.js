@@ -1,5 +1,11 @@
-// [ERR-UNIT-02] Logic Error: ignores upper bound max
 export function clamp(value, min, max) {
-  if (value < min) return min;
-  return value;
+  return Math.min(Math.max(value, min), max);
+}
+
+export function add(a, b) {
+  return a + b;
+}
+
+export function multiply(a, b) {
+  return a * b;
 }
