@@ -1,4 +1,4 @@
-// [ERR-TYP-09] Type Error: Parameter 'payload' implicitly has an 'any' type under strict: true
-export function serializePayload(payload) {
+// [ERR-TYP-09] Fixed: explicit parameter type so it is not implicitly `any` under strict.
+export function serializePayload(payload: unknown): string {
   return JSON.stringify(payload);
 }
