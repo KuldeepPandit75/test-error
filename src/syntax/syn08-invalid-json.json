@@ -1,0 +1,5 @@
+{
+  "errorId": "ERR-SYN-08",
+  unquotedKey: "Missing quotes around JSON key",
+  "items": [1, 2, 3,],
+}

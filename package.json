@@ -6,12 +6,17 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "jest"
   },
   "dependencies": {
     "next": "16.1.6",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "17.0.2",
+    "nonexistent-ghost-pkg-xyz": "^1.0.0",
+    "lodash": ">>invalid..semver",
+    "local-missing-lib": "file:./packages/does-not-exist",
+    "broken-git-dep": "git+https://invalid.example.com/nonexistent/repo.git#main"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

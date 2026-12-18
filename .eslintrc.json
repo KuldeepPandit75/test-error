@@ -5,7 +5,8 @@
   },
   "extends": "eslint:recommended",
   "rules": {
-    "no-unused-vars": "error"
+    "no-unused-vars": "error",
+    "semi": "invalid-severity-level"
   }
 }
 

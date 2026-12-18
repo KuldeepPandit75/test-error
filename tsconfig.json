@@ -19,7 +19,8 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"],
+      "@missing/*": ["./src/does-not-exist/*"]
     }
   },
   "include": [

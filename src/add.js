@@ -1,8 +1,5 @@
-import { multiply } from "./multiplyy.js"; // WRONG FILE NAME
-
 export function add(a, b) {
-
-  const unused = 10; // ESLINT ERROR
+  const unused = 10; // [ERR-LNT-01] ESLint no-unused-vars error
 
   return a + b;
 }
