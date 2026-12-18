@@ -1,12 +1,12 @@
-// [ERR-CFG-05] Configuration Error: Invalid Jest testEnvironment and non-existent moduleNameMapper path
+// Fixed: valid testEnvironment and moduleNameMapper
 module.exports = {
-  testEnvironment: "browser-invalid",
+  testEnvironment: "jsdom",
   moduleNameMapper: {
-    "^@missing/(.*)$": "<rootDir>/nonexistent-dir/$1",
+    "^@/(.*)$": "<rootDir>/src/$1",
   },
   coverageThreshold: {
     global: {
-      branches: 150,
+      branches: 80,
     },
   },
 };
