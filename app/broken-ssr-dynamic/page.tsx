@@ -1,10 +1,8 @@
 'use client';
-// [ERR-BLD-07] Build Error: `ssr: false` is not allowed with `next/dynamic` inside Server Components
 import dynamic from "next/dynamic";
 
 const ClientOnlyWidget = dynamic(
-  () => import("../../src/build/bld06-missing-css"),
-  { ssr: false }
+  () => import("../../src/build/bld06-missing-css")
 );
 
 export default function BrokenSsrDynamicPage() {
